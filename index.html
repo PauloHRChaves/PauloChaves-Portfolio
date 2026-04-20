@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>PHRC</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jersey+25&family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+
+        <!--! ALTERAR add /dist/ -->
+        <script type="module" src="main.js"></script>
+        <link href="output.css" rel="stylesheet" />
+        
+        <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2/tsparticles.slim.bundle.min.js"></script>
+        <script src="https://kit.fontawesome.com/1c5e7031e2.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+
+    </head>
+  
+    <body class="bg-black font-sans antialiased text-white">
+        <div id="loader" class="fixed inset-0 bg-black z-[9999] flex items-center justify-center">
+            <div class="loader-spinner"></div>
+        </div>
+
+        <div class="divPai relative w-full">
+            
+            <section class="sec1 bg-black fixed top-0 left-0 w-full h-screen z-10 overflow-hidden pointer-events-none flex items-center justify-center">
+                <canvas id="warp-canvas" class="absolute inset-0 w-full h-screen"></canvas>
+                
+                <div class="content-wrapper absolute inset-0 flex items-center justify-center">
+                    <div class="white absolute inset-0 bg-transparent"></div>
+                    
+                    <div class="hi relative flex flex-col">
+                        <div class="relative flex flex-row justify-center">
+                            <h1 class="text-9xl font-extrabold">OLÁ </h1>
+                            <!--! ALTERAR-->
+                            <img src="static/1f44b2.gif" class="scale-x-[-1] w-32 h-32" alt="Descrição">
+                        </div>
+                        <h1 class="text-4xl font-extrabold">Este é meu <span class="text-blue-700">PORTFÓLIO</span></h1> 
+                    </div>
+                </div>
+            </section>
+
+            <section class="sec2 relative w-full h-screen flex items-center justify-center">
+                <div id="tsparticles"></div>
+                <div class="fade-bottom"></div>
+
+                <main class="main relative z-10 flex flex-col items-center justify-center text-center p-20 rounded-2xl">
+                    <div>
+                        <h1 class="hero-title jersey-25 text-7xl md:text-9xl font-extrabold flex flex-wrap justify-center items-center gap-x-4">
+                            Paulo 
+                            <span id="animar-nome" class="text-blue-700">HR</span> 
+                            Chaves
+                        </h1>
+                        <div class="info-desc relative flex flex-col opacity-0">
+                            <div class="flex justify-center">
+                                <p class="hero-desc text-2xl text-gray-300 mt-4">Estudante de Ciência da Computação /</p>
+                                <p class="hero-desc text-2xl text-gray-300 mt-4">Desenvolvedor FullStack</p>
+                            </div>
+
+                            <div class="social-links">
+                                <a href="https://github.com/PauloHRChaves" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </section>
+
+            <section class="sec3">
+            </section>
+
+        </div>
+    </body>
+</html>
